@@ -1,0 +1,3 @@
+import type { Metadata } from "next"; import { Section } from "@/components/section"; import { FAQList } from "@/components/faq-list"; import { CTABand } from "@/components/cta-band";
+export const metadata:Metadata={title:"FAQ",description:"Frequently asked questions about AI video production, revisions, timelines, tools, and agency collaboration."};
+export default function FAQ(){return <><Section className="pt-36" eyebrow="FAQ" title="Everything worth clarifying before production starts." intro="Clear scope makes better creative. These answers cover the most common questions about working together."><FAQList/></Section><CTABand/></>}

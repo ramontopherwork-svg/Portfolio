@@ -1,0 +1,2 @@
+import type { MetadataRoute } from "next"; import { projects } from "@/data/projects";
+export default function sitemap():MetadataRoute.Sitemap{const base="https://example.com";const pages=["","/work","/services","/about","/process","/testimonials","/faq","/contact","/creative-lab","/prompt-library","/behind-the-scenes"];return [...pages.map(url=>({url:base+url,lastModified:new Date(),changeFrequency:"monthly" as const,priority:url===""?1:.8})),...projects.map(p=>({url:`${base}/work/${p.slug}`,lastModified:new Date(),changeFrequency:"monthly" as const,priority:.7}))]}

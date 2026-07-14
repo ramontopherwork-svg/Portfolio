@@ -1,0 +1,2 @@
+import Link from "next/link"; import { Button } from "@/components/ui/button";
+export default function NotFound(){return <section className="grid min-h-[80vh] place-items-center px-5 text-center"><div><p className="font-mono text-violet-300">404</p><h1 className="mt-4 text-5xl font-semibold">This frame did not make the final cut.</h1><p className="mt-5 text-zinc-400">The page may have moved or never existed.</p><Button className="mt-8" asChild><Link href="/">Back home</Link></Button></div></section>}

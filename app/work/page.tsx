@@ -1,0 +1,3 @@
+import type { Metadata } from "next"; import { projects } from "@/data/projects"; import { ProjectCard } from "@/components/project-card"; import { Section } from "@/components/section"; import { CTABand } from "@/components/cta-band";
+export const metadata:Metadata={title:"Work",description:"Selected AI UGC, performance creative, product video, and character-led content projects."};
+export default function Work(){return <><Section className="pt-36" eyebrow="Selected work" title="Case studies, not just a highlight reel." intro="See the strategic decisions, production systems, and creative lessons behind each project."><div className="grid gap-5 md:grid-cols-2">{projects.map((p,i)=><ProjectCard key={p.slug} project={p} featured={i===0}/>)}</div></Section><CTABand/></>}
